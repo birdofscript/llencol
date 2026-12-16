@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Llençol</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root { --bg: #fbfaf8; --fg: #1c1b19; --mut: #6b6862; --line: #e3e0da; --acc: #b5442e; --panel: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1c1a; --fg: #ecebe8; --mut: #a09d96; --line: #35332f; --acc: #f0a08c; --panel: #242320; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--acc); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+  header.top { display: flex; align-items: center; gap: 12px; padding: 22px 0; }
+  header.top img { width: 36px; height: 36px; }
+  header.top b { font-size: 20px; }
+  header.top .grow { flex: 1; }
+  header.top a { text-decoration: none; font-weight: 600; margin-left: 16px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 26px 0 10px; letter-spacing: -.01em; }
+  h2 { font-size: 22px; margin: 34px 0 6px; }
+  .lead { font-size: 20px; color: var(--mut); margin: 0 0 22px; }
+  .soon { display: inline-block; background: var(--acc); color: var(--bg); font-weight: 700; border-radius: 10px; padding: 11px 18px; }
+  figure { margin: 30px 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+  li { margin: 8px 0; }
+  code { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: .9em; }
+  section + section { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 10px; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 40px; color: var(--mut); font-size: 15px; }
+  [data-l] { display: none; }
+  html[data-lang=en] [data-l=en], html[data-lang=ca] [data-l=ca] { display: revert; }
+</style>
+<script>for (const l of navigator.languages || [navigator.language]) { const id = l.slice(0, 2).toLowerCase(); if (id === 'ca' || id === 'es') { document.documentElement.dataset.lang = 'ca'; break; } if (id === 'en') break; }</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><img src="../icon.png" alt=""><b>Llençol</b><span class="grow"></span>
+  <a href="../"><span data-l="en">Home</span><span data-l="ca">Inici</span></a>
+  <a href="../privacy/"><span data-l="en">Privacy</span><span data-l="ca">Privacitat</span></a></header>
+<p><a href="#en">English</a> · <a href="#ca">Català</a></p>
+<section lang="en" id="en">
+<h1>Privacy policy — Llençol</h1>
+<p><em>Last updated: 16 December 2026</em></p>
+<p>Llençol is a Chrome extension that saves web pages to your computer.</p>
+<p><strong>Llençol does not collect, transmit or share any data.</strong></p>
+<ul>
+<li>Everything happens inside your browser. Pages are analysed, captured and converted locally.</li>
+<li>There are no servers, no accounts, no analytics, no telemetry and no advertising.</li>
+<li>Captures are kept in the browser's local storage only until you save them; the oldest ones are deleted automatically. Your settings are stored locally with <code>chrome.storage</code>.</li>
+<li>The extension only acts on a page when you ask it to (toolbar button or keyboard shortcut).</li>
+<li>Files are saved to your Downloads folder, or to a folder you choose yourself in the options. Llençol reads nothing from that folder.</li>
+<li>The optional "access to all sites" permission is requested only when you ask for something that needs it. With the complete page, single file and images formats it is used to download the resources of the page you are saving — images, style sheets and fonts hosted on other servers — and put them in the saved file; those requests go from your browser straight to the servers the page already uses. With "several tabs at once" it is what lets Llençol capture tabs other than the one you clicked on. It is used for nothing else.</li>
+<li>The "Buy me a coffee" link opens buymeacoffee.com in a new tab only if you click it (the same goes for its QR code, which is a picture inside the extension). The address carries the mark <code>utm_source=llencol</code>, which only tells the author that the visit came from the extension; it carries nothing about you or the pages you save. That site has its own privacy policy.</li>
+</ul>
+<p>Contact: <a href="mailto:birdofscript@gmail.com">birdofscript@gmail.com</a></p>
+</section>
+<section lang="ca" id="ca">
+<h1>Política de privacitat — Llençol</h1>
+<p><em>Darrera actualització: 16 de desembre de 2026</em></p>
+<p>Llençol és una extensió de Chrome que desa pàgines web al teu ordinador.</p>
+<p><strong>Llençol no recull, no transmet i no comparteix cap dada.</strong></p>
+<ul>
+<li>Tot passa dins del teu navegador. Les pàgines s'analitzen, es capturen i es converteixen localment.</li>
+<li>No hi ha servidors, ni comptes, ni analítiques, ni telemetria, ni publicitat.</li>
+<li>Les captures es guarden a l'emmagatzematge local del navegador només fins que les deses; les més antigues s'esborren soles. La configuració es guarda localment amb <code>chrome.storage</code>.</li>
+<li>L'extensió només actua sobre una pàgina quan tu ho demanes (botó de la barra o drecera de teclat).</li>
+<li>Els fitxers es desen a la carpeta de Baixades, o a una carpeta que triïs tu mateix a les opcions. Llençol no llegeix res d'aquesta carpeta.</li>
+<li>El permís opcional d'«accés a tots els llocs» només es demana quan demanes una cosa que el necessita. Amb els formats pàgina completa, un sol arxiu i imatges serveix per descarregar els recursos de la pàgina que estàs desant —imatges, fulls d'estil i fonts allotjats en altres servidors— i posar-los dins el fitxer desat; aquestes peticions van del teu navegador directament als servidors que la pàgina ja fa servir. Amb «diverses pestanyes de cop» és el que permet capturar pestanyes que no són la que has clicat. No es fa servir per a res més.</li>
+<li>L'enllaç «Convida'm a un cafè» obre buymeacoffee.com en una pestanya nova només si el cliques (igual que el seu codi QR, que és un dibuix de dins l'extensió). L'adreça porta la marca <code>utm_source=llencol</code>, que només diu a l'autor que la visita ve de l'extensió; no porta res sobre tu ni sobre les pàgines que deses. Aquell lloc té la seva pròpia política de privacitat.</li>
+</ul>
+<p>Contacte: <a href="mailto:birdofscript@gmail.com">birdofscript@gmail.com</a></p>
+</section>
+
+<footer>Llençol · <a href="mailto:birdofscript@gmail.com">birdofscript@gmail.com</a></footer>
+</div>
+</body>
+</html>

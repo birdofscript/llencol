@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Llençol — Save any page as image, PDF & more</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg: #fbfaf8; --fg: #1c1b19; --mut: #6b6862; --line: #e3e0da; --acc: #b5442e; --panel: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1c1a; --fg: #ecebe8; --mut: #a09d96; --line: #35332f; --acc: #f0a08c; --panel: #242320; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--acc); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+  header.top { display: flex; align-items: center; gap: 12px; padding: 22px 0; }
+  header.top img { width: 36px; height: 36px; }
+  header.top b { font-size: 20px; }
+  header.top .grow { flex: 1; }
+  header.top a { text-decoration: none; font-weight: 600; margin-left: 16px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 26px 0 10px; letter-spacing: -.01em; }
+  h2 { font-size: 22px; margin: 34px 0 6px; }
+  .lead { font-size: 20px; color: var(--mut); margin: 0 0 22px; }
+  .soon { display: inline-block; background: var(--acc); color: var(--bg); font-weight: 700; border-radius: 10px; padding: 11px 18px; }
+  figure { margin: 30px 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+  li { margin: 8px 0; }
+  code { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: .9em; }
+  section + section { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 10px; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 40px; color: var(--mut); font-size: 15px; }
+  [data-l] { display: none; }
+  html[data-lang=en] [data-l=en], html[data-lang=ca] [data-l=ca] { display: revert; }
+</style>
+<script>for (const l of navigator.languages || [navigator.language]) { const id = l.slice(0, 2).toLowerCase(); if (id === 'ca' || id === 'es') { document.documentElement.dataset.lang = 'ca'; break; } if (id === 'en') break; }</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><img src="icon.png" alt=""><b>Llençol</b><span class="grow"></span>
+  <a href="./"><span data-l="en">Home</span><span data-l="ca">Inici</span></a>
+  <a href="privacy/"><span data-l="en">Privacy</span><span data-l="ca">Privacitat</span></a></header>
+
+<div data-l="en">
+  <h1>Save any web page as image, PDF and more</h1>
+  <p class="lead">A Chrome extension that saves the page you are looking at in one click, and gets right the cases where other capture tools fail: open dialogs, inner scrolls, sticky headers.</p>
+  <span class="soon">Coming soon to the Chrome Web Store</span>
+  <figure><img src="shots/en-1.png" alt="The Llençol popup over a web page" width="1280" height="800"></figure>
+  <h2>It looks at the page before capturing</h2>
+  <p>If a dialog is open, Llençol saves the dialog — all of it, including the part hidden by its own scroll. Scrolling panels are unfolded, and text fields are shown in full.</p>
+  <figure><img src="shots/en-2.png" alt="Detected areas marked on the page with letters" width="1280" height="800"></figure>
+  <h2>An editor, if you want one</h2>
+  <p>Crop, annotate, and change format, quality and page size without capturing again.</p>
+  <figure><img src="shots/en-5.png" alt="The Llençol editor with a paged PDF" width="1280" height="800"></figure>
+  <h2>Private by design</h2>
+  <p>Everything happens in your browser. Llençol has no servers, collects nothing and contains no analytics. <a href="privacy/">Privacy policy</a>.</p>
+</div>
+<div data-l="ca">
+  <h1>Desa qualsevol pàgina web com a imatge, PDF i més</h1>
+  <p class="lead">Una extensió de Chrome que desa la pàgina que tens al davant amb un clic, i encerta els casos on altres eines de captura fallen: diàlegs oberts, scrolls interns, capçaleres enganxoses.</p>
+  <span class="soon">Aviat a la Chrome Web Store</span>
+  <figure><img src="shots/ca-1.png" alt="El popup de Llençol sobre una pàgina web" width="1280" height="800"></figure>
+  <h2>Mira la pàgina abans de capturar</h2>
+  <p>Si hi ha un diàleg obert, Llençol desa el diàleg, sencer, amb la part que amaga el seu propi scroll. Els panells amb scroll es despleguen, i els camps de text es mostren sencers.</p>
+  <figure><img src="shots/ca-2.png" alt="Zones detectades marcades a la pàgina amb lletres" width="1280" height="800"></figure>
+  <h2>Un editor, si el vols</h2>
+  <p>Retalla, anota i canvia format, qualitat i mida de pàgina sense tornar a capturar.</p>
+  <figure><img src="shots/ca-5.png" alt="L'editor de Llençol amb un PDF en pàgines" width="1280" height="800"></figure>
+  <h2>Privada per disseny</h2>
+  <p>Tot passa al teu navegador. Llençol no té servidors, no recull res i no té analítiques. <a href="privacy/#ca">Política de privacitat</a>.</p>
+</div>
+<footer>Llençol · <a href="mailto:birdofscript@gmail.com">birdofscript@gmail.com</a></footer>
+</div>
+</body>
+</html>
