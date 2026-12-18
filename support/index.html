@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — Llençol</title>
+<link rel="icon" href="../icon.png">
+<style>
+  :root { --bg: #fbfaf8; --fg: #1c1b19; --mut: #6b6862; --line: #e3e0da; --acc: #b5442e; --panel: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1c1a; --fg: #ecebe8; --mut: #a09d96; --line: #35332f; --acc: #f0a08c; --panel: #242320; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--acc); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+  header.top { display: flex; align-items: center; gap: 12px; padding: 22px 0; }
+  header.top img { width: 36px; height: 36px; }
+  header.top b { font-size: 20px; }
+  header.top .grow { flex: 1; }
+  header.top a { text-decoration: none; font-weight: 600; margin-left: 16px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 26px 0 10px; letter-spacing: -.01em; }
+  h2 { font-size: 22px; margin: 34px 0 6px; }
+  .lead { font-size: 20px; color: var(--mut); margin: 0 0 22px; }
+  .soon { display: inline-block; background: var(--acc); color: var(--bg); font-weight: 700; border-radius: 10px; padding: 11px 18px; }
+  figure { margin: 30px 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--line); }
+  li { margin: 8px 0; }
+  code { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: .9em; }
+  section + section { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 10px; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 40px; color: var(--mut); font-size: 15px; }
+  [data-l] { display: none; }
+  html[data-lang=en] [data-l=en], html[data-lang=ca] [data-l=ca] { display: revert; }
+</style>
+<script>for (const l of navigator.languages || [navigator.language]) { const id = l.slice(0, 2).toLowerCase(); if (id === 'ca' || id === 'es') { document.documentElement.dataset.lang = 'ca'; break; } if (id === 'en') break; }</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><img src="../icon.png" alt=""><b>Llençol</b><span class="grow"></span>
+  <a href="../"><span data-l="en">Home</span><span data-l="ca">Inici</span></a>
+  <a href="../support/"><span data-l="en">Support</span><span data-l="ca">Ajuda</span></a>
+  <a href="../privacy/"><span data-l="en">Privacy</span><span data-l="ca">Privacitat</span></a></header>
+
+<div data-l="en">
+  <h1>Help</h1>
+  <h2>Where are my files?</h2>
+  <p>In the <strong>Llençol</strong> folder inside <strong>Downloads</strong>. Their names start with the date and time, so the newest is last. The notice that appears on the page after saving has a button that shows the file.</p>
+  <h2>Llençol does nothing on a page</h2>
+  <p>Browsers keep some pages to themselves: their settings, their extension stores, new tabs and, unless you allow it, local files. Llençol says so in its window. On any other page, allow Llençol to read the site when the browser asks.</p>
+  <h2>On a Mac, with Safari</h2>
+  <ul>
+    <li>Open the <strong>Llençol</strong> app once. It tells you whether the extension is on, and its button opens Safari's settings: turn Llençol on under <strong>Extensions</strong>.</li>
+    <li>The first time you use it on a website, Safari asks whether to allow it, for one day or always.</li>
+    <li>In Safari the app writes the files: if saving fails, open the Llençol app once and try again.</li>
+    <li>After an update, quit Safari and open it again.</li>
+  </ul>
+  <h2>The keyboard shortcut</h2>
+  <p>Option + Shift + S on a Mac, Alt + Shift + S elsewhere. Each browser lets you change it in its extension settings.</p>
+  <h2>Anything else</h2>
+  <p>Write to the address at the bottom of this page, in English, Catalan or Spanish. Say which browser and which page, if you can.</p>
+</div>
+<div data-l="ca">
+  <h1>Ajuda</h1>
+  <h2>On són els meus fitxers?</h2>
+  <p>A la carpeta <strong>Llençol</strong> de <strong>Baixades</strong>. Els noms comencen per la data i l'hora, i el més nou queda al final. L'avís que surt a la pàgina després de desar té un botó que ensenya el fitxer.</p>
+  <h2>Llençol no fa res en una pàgina</h2>
+  <p>Els navegadors es reserven algunes pàgines: la seva configuració, les seves botigues d'extensions, les pestanyes noves i, si no ho permets, els fitxers locals. Llençol ho diu a la seva finestra. A qualsevol altra pàgina, deixa que Llençol llegeixi el web quan el navegador t'ho pregunti.</p>
+  <h2>Al Mac, amb Safari</h2>
+  <ul>
+    <li>Obre un cop l'app <strong>Llençol</strong>. Et diu si l'extensió està activada, i el seu botó obre la configuració de Safari: activa Llençol a <strong>Extensions</strong>.</li>
+    <li>El primer cop que la facis servir en un web, Safari et preguntarà si li dones permís, per un dia o per sempre.</li>
+    <li>A Safari, els fitxers els escriu l'app: si no es poden desar, obre un cop l'app Llençol i torna-ho a provar.</li>
+    <li>Després d'una actualització, tanca Safari i torna'l a obrir.</li>
+  </ul>
+  <h2>La drecera de teclat</h2>
+  <p>Opció + Maj + S al Mac, Alt + Maj + S als altres ordinadors. Cada navegador la deixa canviar a la configuració de les seves extensions.</p>
+  <h2>Qualsevol altra cosa</h2>
+  <p>Escriu a l'adreça del peu d'aquesta pàgina, en català, castellà o anglès. Si pots, digues quin navegador i quina pàgina.</p>
+</div>
+<footer>Llençol · <a href="mailto:birdofscript@gmail.com">birdofscript@gmail.com</a></footer>
+</div>
+</body>
+</html>
